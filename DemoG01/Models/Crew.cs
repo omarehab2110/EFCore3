@@ -1,4 +1,5 @@
-﻿    using System;
+﻿using Microsoft.EntityFrameworkCore;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -13,7 +14,7 @@ namespace DemoG01.Models
 
         public string Host1 { get; set; }
         public string Host2 { get; set; }
-
+        
         public int AirCraftId { get; set; }
         public AirCraft AirCraft { get; set; }
     }

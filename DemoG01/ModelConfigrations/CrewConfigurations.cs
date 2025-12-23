@@ -14,7 +14,7 @@ namespace DemoG01.ModelConfigrations
     {
        public void Configure(EntityTypeBuilder<Crew> builder)
         {
-
+            builder .HasKey(c => c.AirCraftId);
             builder.HasOne(ac => ac.AirCraft)
                 .WithOne(c => c.Crew).HasForeignKey<Crew>(a => a.AirCraftId);
 
